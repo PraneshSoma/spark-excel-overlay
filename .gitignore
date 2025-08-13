@@ -1,0 +1,12 @@
+
+target/
+project/target/
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+.metals/
+.bloop/
+dist/
+.DS_Store
